@@ -1,0 +1,33 @@
+{
+  "name": "agentcore-learning-sample",
+  "version": "0.1.0",
+  "description": "Teaching-friendly AWS Agentcore example with a CLI and weather tool",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "dev:cli": "ts-node src/index.ts",
+    "dev:http": "ts-node src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "aws",
+    "agentcore",
+    "genai",
+    "bedrock",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.940.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
