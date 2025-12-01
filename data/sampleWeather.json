@@ -1,0 +1,20 @@
+[
+  {
+    "location": "seattle",
+    "conditions": "Cloudy with light rain",
+    "temperatureC": 12,
+    "humidityPct": 81
+  },
+  {
+    "location": "new york",
+    "conditions": "Sunny intervals",
+    "temperatureC": 19,
+    "humidityPct": 55
+  },
+  {
+    "location": "san francisco",
+    "conditions": "Fog burning off by noon",
+    "temperatureC": 15,
+    "humidityPct": 68
+  }
+]
